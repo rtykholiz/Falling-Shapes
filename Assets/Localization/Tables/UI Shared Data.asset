@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: UI
+  m_TableCollectionNameGuidString: 17b19f1967ee03c408b7a1e61f6acebc
+  m_Entries:
+  - m_Id: 1959337984
+    m_Key: title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2278105088
+    m_Key: pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2278105089
+    m_Key: continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2278105090
+    m_Key: gameLose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493696
+    m_Key: gameWon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493697
+    m_Key: restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493698
+    m_Key: levels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493699
+    m_Key: rules
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493700
+    m_Key: level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493701
+    m_Key: score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493702
+    m_Key: time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493703
+    m_Key: largestGroup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493704
+    m_Key: points
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493705
+    m_Key: sums
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493706
+    m_Key: startGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493707
+    m_Key: back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493708
+    m_Key: rulesButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493709
+    m_Key: nextLevel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493710
+    m_Key: tryAgain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493711
+    m_Key: merges
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688000
+    m_Key: collisions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688001
+    m_Key: groupsCleared
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688002
+    m_Key: levelPassed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688003
+    m_Key: settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688004
+    m_Key: volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688005
+    m_Key: language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688006
+    m_Key: ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688007
+    m_Key: adText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688008
+    m_Key: adCloseIn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688009
+    m_Key: adClose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882876387328
+    m_Key: hints
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882935107584
+    m_Key: hintCollect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882935107585
+    m_Key: hintNumbers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882935107586
+    m_Key: hintOr
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882935107587
+    m_Key: hintFewer
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3864878075488239867
+  references:
+    version: 2
+    RefIds:
+    - rid: 3864878075488239867
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1796579801126

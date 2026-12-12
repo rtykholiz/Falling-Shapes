@@ -1,0 +1,455 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78dc682dca49dc64fb140820c6ea2b8b, type: 3}
+  m_Name: LevelDatabase
+  m_EditorClassIdentifier: 
+  _levels:
+  - _difficulty: 1
+    _target: 20
+    _matchRule: 3
+    _shapes: 00000000
+    _colors: 0100000005000000
+    _numbers: 010000000200000003000000
+    _fallSpeeds:
+    - 2
+    _reboundForces:
+    - 2
+    - 3
+    _availableSums: 040000000500000006000000
+    _spawnInterval: 1.5
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 60
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 2
+    _target: 35
+    _matchRule: 3
+    _shapes: 01000000
+    _colors: 000000000600000003000000
+    _numbers: 010000000200000003000000
+    _fallSpeeds:
+    - 2
+    - 3
+    _reboundForces:
+    - 2
+    - 3
+    _availableSums: 040000000500000006000000
+    _spawnInterval: 1.45
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 60
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 3
+    _target: 40
+    _matchRule: 3
+    _shapes: 0000000002000000
+    _colors: 0700000002000000
+    _numbers: 010000000200000003000000
+    _fallSpeeds:
+    - 2
+    - 3
+    _reboundForces:
+    - 2
+    - 3
+    _availableSums: 040000000600000008000000
+    _spawnInterval: 1.4
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 60
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 4
+    _target: 55
+    _matchRule: 3
+    _shapes: 0100000002000000
+    _colors: 040000000500000006000000
+    _numbers: 01000000020000000300000004000000
+    _fallSpeeds:
+    - 2
+    - 3
+    _reboundForces:
+    - 2
+    - 3
+    - 4
+    _availableSums: 050000000700000009000000
+    _spawnInterval: 1.35
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 60
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 5
+    _target: 60
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 0300000001000000
+    _numbers: 01000000020000000300000004000000
+    _fallSpeeds:
+    - 2
+    - 3
+    _reboundForces:
+    - 2
+    - 3
+    - 4
+    _availableSums: 050000000700000009000000
+    _spawnInterval: 1.3
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 60
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 6
+    _target: 75
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 020000000700000005000000
+    _numbers: 01000000020000000300000004000000
+    _fallSpeeds:
+    - 2
+    - 3
+    - 4
+    _reboundForces:
+    - 3
+    - 4
+    _availableSums: 06000000080000000a000000
+    _spawnInterval: 1.25
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 30
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 7
+    _target: 80
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 060000000400000003000000
+    _numbers: 01000000020000000300000005000000
+    _fallSpeeds:
+    - 2
+    - 3
+    - 4
+    _reboundForces:
+    - 3
+    - 4
+    _availableSums: 06000000080000000a000000
+    _spawnInterval: 1.2
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 60
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 8
+    _target: 85
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 0500000002000000
+    _numbers: 0100000002000000030000000400000005000000
+    _fallSpeeds:
+    - 3
+    - 4
+    _reboundForces:
+    - 3
+    - 4
+    - 5
+    _availableSums: 070000000a0000000c000000
+    _spawnInterval: 1.15
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 60
+      _reload: 0
+      _startReady: 0
+  - _difficulty: 9
+    _target: 90
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 07000000010000000300000002000000
+    _numbers: 01000000020000000500000008000000
+    _fallSpeeds:
+    - 3
+    - 4
+    _reboundForces:
+    - 3
+    - 4
+    - 5
+    _availableSums: 0a0000000d0000000f000000
+    _spawnInterval: 1.1
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 60
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 10
+    _target: 95
+    _matchRule: 3
+    _shapes: 010000000200000000000000
+    _colors: 00000000060000000400000005000000
+    _numbers: 0100000002000000030000000400000006000000
+    _fallSpeeds:
+    - 1
+    - 2
+    - 3
+    - 4
+    _reboundForces:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    _availableSums: 07000000080000000c000000
+    _spawnInterval: 1.05
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 62
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 11
+    _target: 100
+    _matchRule: 3
+    _shapes: 0000000001000000
+    _colors: 020000000100000007000000
+    _numbers: 02000000030000000400000005000000
+    _fallSpeeds:
+    - 1
+    - 2
+    - 3
+    _reboundForces:
+    - 2
+    - 3
+    - 4
+    - 5
+    _availableSums: 08000000090000000d000000
+    _spawnInterval: 1.05
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 64
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 12
+    _target: 105
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 0400000006000000
+    _numbers: 02000000030000000400000006000000
+    _fallSpeeds:
+    - 1
+    - 2
+    - 3
+    _reboundForces:
+    - 3
+    - 4
+    - 5
+    _availableSums: 08000000090000000e000000
+    _spawnInterval: 1.05
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 66
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 13
+    _target: 110
+    _matchRule: 3
+    _shapes: 0000000002000000
+    _colors: 03000000000000000100000004000000
+    _numbers: 02000000030000000500000006000000
+    _fallSpeeds:
+    - 1
+    - 2
+    - 3
+    _reboundForces:
+    - 3
+    - 4
+    - 5
+    _availableSums: 080000000b0000000f000000
+    _spawnInterval: 1
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 68
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 14
+    _target: 115
+    _matchRule: 3
+    _shapes: 0100000002000000
+    _colors: 06000000070000000200000004000000
+    _numbers: 02000000040000000500000006000000
+    _fallSpeeds:
+    - 2
+    - 3
+    - 4
+    _reboundForces:
+    - 3
+    - 4
+    - 5
+    _availableSums: 0a0000000b00000010000000
+    _spawnInterval: 1
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 60
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 15
+    _target: 120
+    _matchRule: 3
+    _shapes: 0000000001000000
+    _colors: 0100000005000000070000000200000004000000
+    _numbers: 0100000002000000040000000500000007000000
+    _fallSpeeds:
+    - 2
+    - 3
+    - 4
+    _reboundForces:
+    - 4
+    - 5
+    _availableSums: 090000000b00000010000000
+    _spawnInterval: 0.95
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 70
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 16
+    _target: 125
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 000000000200000004000000
+    _numbers: 03000000040000000500000007000000
+    _fallSpeeds:
+    - 2
+    - 3
+    - 4
+    _reboundForces:
+    - 4
+    - 5
+    _availableSums: 0a0000000c00000012000000
+    _spawnInterval: 0.95
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 71
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 17
+    _target: 130
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 03000000060000000700000004000000
+    _numbers: 03000000040000000600000007000000
+    _fallSpeeds:
+    - 3
+    - 4
+    _reboundForces:
+    - 4
+    - 5
+    _availableSums: 0a0000000d00000012000000
+    _spawnInterval: 0.9
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 73
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 18
+    _target: 135
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 04000000010000000000000002000000
+    _numbers: 03000000050000000600000008000000
+    _fallSpeeds:
+    - 3
+    - 4
+    _reboundForces:
+    - 4
+    - 5
+    _availableSums: 0b0000000e00000015000000
+    _spawnInterval: 0.9
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 75
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 19
+    _target: 140
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 07000000050000000600000001000000
+    _numbers: 03000000050000000700000008000000
+    _fallSpeeds:
+    - 3
+    - 4
+    _reboundForces:
+    - 4
+    - 5
+    _availableSums: 0a0000000f00000013000000
+    _spawnInterval: 0.85
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 77
+      _reload: 1
+      _startReady: 0
+  - _difficulty: 20
+    _target: 150
+    _matchRule: 3
+    _shapes: 000000000100000002000000
+    _colors: 02000000030000000400000000000000
+    _numbers: 04000000050000000700000009000000
+    _fallSpeeds:
+    - 3
+    - 4
+    _reboundForces:
+    - 5
+    _availableSums: 0e0000001000000017000000
+    _spawnInterval: 0.85
+    _groupSpeedPerPart: 0.1
+    _allowRotation: 0
+    _hasSkill: 1
+    _skill:
+      _cooldown: 80
+      _reload: 1
+      _startReady: 0

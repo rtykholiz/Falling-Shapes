@@ -1,0 +1,174 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 17b19f1967ee03c408b7a1e61f6acebc, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1959337984
+    m_Localized: Falling Shapes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2278105088
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2278105089
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2278105090
+    m_Localized: You lost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493696
+    m_Localized: Congratulations, you won!!!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493697
+    m_Localized: Start over
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493698
+    m_Localized: Levels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493699
+    m_Localized: "\u2022 Press and hold an element, then drag it with your cursor
+      or finger.\n\u2022 Elements that match by the level's rule (color, shape or
+      number) stick together when you are holding one of them.\n\u2022 When a group's
+      numbers add up to one of the level's sums, the group disappears and the sum
+      goes to your <color=#4ADE80><b>+points</b></color>.\n\u2022 If the element
+      you are holding touches one that doesn't match, it bounces away and <color=#F87171><b>its
+      number is taken from your points</b></color>.\n\u2022 Objects pile up at the
+      bottom of the screen. If there are too many, the game is over.\n\u2022 Reach
+      the required points to complete the level.\n\u2022 Each level starts at 0 points.
+      If your points drop to 0 or below, the game is over."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493700
+    m_Localized: Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493701
+    m_Localized: Points earned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493702
+    m_Localized: Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493703
+    m_Localized: Largest group
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493704
+    m_Localized: Points
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493705
+    m_Localized: Sums
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493706
+    m_Localized: Start game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493707
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493708
+    m_Localized: Game rules
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493709
+    m_Localized: Next level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493710
+    m_Localized: Try again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286493711
+    m_Localized: Merges
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688000
+    m_Localized: Collisions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688001
+    m_Localized: Groups cleared
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688002
+    m_Localized: Level {0} complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688003
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688004
+    m_Localized: Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688005
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688006
+    m_Localized: Advertisement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688007
+    m_Localized: Your ad could be here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688008
+    m_Localized: Close in {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2290688009
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882876387328
+    m_Localized: Hints
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882935107584
+    m_Localized: Collect objects of the same color and shape so that the sum of their
+      numbers equals one of the level's sums.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882935107585
+    m_Localized: 'Numbers on this level''s objects: <b>{0}</b>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882935107586
+    m_Localized: or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2105882935107587
+    m_Localized: "The fewer objects in a group, the faster you collect it. Don't
+      touch other objects \u2014 it costs points."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

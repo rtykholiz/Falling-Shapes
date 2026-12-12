@@ -1,0 +1,54 @@
+Key,en,de,uk
+title,Falling Shapes,Fallende Formen,Падаючі фігури
+pause,Pause,Pause,Пауза
+continue,Continue,Weiter,Продовжити
+gameLose,You lost,Du hast verloren,Ви програли
+gameWon,"Congratulations, you won!!!","Glückwunsch, du hast gewonnen!!!","Вітаю, ви виграли!!!"
+restart,Start over,Neu starten,Почати знову
+levels,Levels,Level,Рівні
+rules,"• Press and hold an element, then drag it with your cursor or finger.
+• Elements that match by the level's rule (color, shape or number) stick together when you are holding one of them.
+• When a group's numbers add up to one of the level's sums, the group disappears and the sum goes to your <color=#4ADE80><b>+points</b></color>.
+• If the element you are holding touches one that doesn't match, it bounces away and <color=#F87171><b>its number is taken from your points</b></color>.
+• Objects pile up at the bottom of the screen. If there are too many, the game is over.
+• Reach the required points to complete the level.
+• Each level starts at 0 points. If your points drop to 0 or below, the game is over.","• Halte ein Element gedrückt und ziehe es mit dem Cursor oder Finger.
+• Elemente, die nach der Regel des Levels übereinstimmen (Farbe, Form oder Zahl), verbinden sich, wenn du eines davon hältst.
+• Ergeben die Zahlen einer Gruppe eine der Summen des Levels, verschwindet die Gruppe und die Summe zählt als <color=#4ADE80><b>+Punkte</b></color>.
+• Berührt das gehaltene Element eines, das nicht passt, prallt dieses ab und <color=#F87171><b>seine Zahl wird von deinen Punkten abgezogen</b></color>.
+• Objekte stapeln sich am unteren Bildschirmrand. Sind es zu viele, ist das Spiel vorbei.
+• Erreiche die nötige Punktzahl, um das Level zu schaffen.
+• Jedes Level beginnt mit 0 Punkten. Fällst du auf 0 oder darunter, ist das Spiel vorbei.","• Затисни елемент і тягни його курсором або пальцем.
+• Елементи, що збігаються за правилом рівня (колір, форма чи число), злипаються в одне ціле, коли один із них тримаєш.
+• Сума чисел групи збіглася з однією із сум рівня — група зникає, сума йде в <color=#4ADE80><b>+очки</b></color>.
+• Зачепив об'єктом, який тримаєш, інший, що з ним не збігається, — він відштовхнеться, а з очок <color=#F87171><b>зніметься його число</b></color>.
+• Об'єкти накопичуються внизу екрана. Стало забагато — гру завершено.
+• Набери потрібну кількість очок — рівень пройдено.
+• Рівень починається з 0 очок. Стало 0 або менше — гру завершено."
+level,Level,Level,Рівень
+score,Points earned,Erzielte Punkte,Набрано очок
+time,Time,Zeit,Час
+largestGroup,Largest group,Größte Gruppe,Найбільша група
+points,Points,Punkte,Очки
+sums,Sums,Summen,Суми
+startGame,Start game,Spiel starten,Почати гру
+back,Back,Zurück,Назад
+rulesButton,Game rules,Spielregeln,Правила гри
+nextLevel,Next level,Nächstes Level,Наступний рівень
+tryAgain,Try again,Nochmal versuchen,Спробувати знову
+merges,Merges,Verbindungen,Злипань
+collisions,Collisions,Zusammenstöße,Зіткнень
+groupsCleared,Groups cleared,Entfernte Gruppen,Груп зникло
+levelPassed,Level {0} complete,Level {0} geschafft,Рівень {0} пройдено
+settings,Settings,Einstellungen,Налаштування
+volume,Volume,Lautstärke,Гучність
+language,Language,Sprache,Мова
+ad,Advertisement,Werbung,Реклама
+adText,Your ad could be here,Hier könnte Ihre Werbung stehen,Тут може бути ваша реклама
+adCloseIn,Close in {0},Schließen in {0},Закрити через {0}
+adClose,Close,Schließen,Закрити
+hints,Hints,Hinweise,Підказки
+hintCollect,"Collect objects of the same color and shape so that the sum of their numbers equals one of the level's sums.","Sammle Objekte gleicher Farbe und Form so, dass die Summe ihrer Zahlen einer der Summen des Levels entspricht.","Збирай разом однакові за кольором і формою об'єкти так, щоб сума їхніх чисел дорівнювала одній із сум рівня."
+hintNumbers,Numbers on this level's objects: <b>{0}</b>.,Zahlen auf den Objekten dieses Levels: <b>{0}</b>.,Числа на об'єктах цього рівня: <b>{0}</b>.
+hintOr,or,oder,або
+hintFewer,"The fewer objects in a group, the faster you collect it. Don't touch other objects — it costs points.","Je weniger Objekte in einer Gruppe, desto schneller sammelst du sie. Berühre keine anderen Objekte — das kostet Punkte.","Чим менше об'єктів у групі, тим швидше її зібрати. Не зачіпай інші об'єкти — це мінус очки."
